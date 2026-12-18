@@ -210,6 +210,10 @@
   gap: 8px;
 }
 
+.home-atalhos--tabuadas {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
 .home-atalho {
   position: relative;
   display: flex;
