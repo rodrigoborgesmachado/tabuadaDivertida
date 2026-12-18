@@ -205,6 +205,13 @@
   font-weight: 800;
 }
 
+.article-content ol.expressoes-challenge-list,
+.article-content ol.expressoes-answer-list {
+  margin-left: var(--triple-default-spacing);
+  display: grid;
+  gap: var(--default-spacing);
+}
+
 .expressoes-challenge-list {
   margin-top: 8px;
 }

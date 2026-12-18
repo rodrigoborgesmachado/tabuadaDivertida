@@ -46,6 +46,7 @@ function Breadcrumbs() {
     'beneficios-jogos-educacionas': 'Benefícios dos jogos educacionais',
     'dicas-para-ensinar-matematica-em-casa': 'Dicas para ensinar matemática em casa',
     'expressoes-numericas': 'Expressões numéricas',
+    'porcentagem': 'Porcentagem',
     'tabuada-metodos-antigos-x-modernos': 'Tabuada: métodos antigos x modernos',
   };
 

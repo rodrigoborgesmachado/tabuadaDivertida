@@ -91,6 +91,10 @@ export const PAGINAS: Record<string, Metadados> = {
     titulo: 'Expressões numéricas: ordem das operações e exemplos | Tabuada Divertida',
     descricao: 'Aprenda a resolver expressões numéricas: ordem das operações, parênteses, colchetes e chaves, com exemplos resolvidos.',
   },
+  '/artigos/porcentagem': {
+    titulo: 'Porcentagem: como calcular de cabeça com a tabuada | Tabuada Divertida',
+    descricao: 'Aprenda a calcular porcentagem de cabeça usando a tabuada: atalhos, descontos, aumentos, pegadinhas e desafios com respostas.',
+  },
   '/artigos/tabuada-metodos-antigos-x-modernos': {
     titulo: 'Tabuada: métodos antigos x métodos modernos | Tabuada Divertida',
     descricao: 'Compare as formas tradicionais de ensinar a tabuada com as abordagens modernas, veja prós e contras de cada uma e como combiná-las no aprendizado.',
