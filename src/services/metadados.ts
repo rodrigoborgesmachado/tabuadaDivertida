@@ -95,6 +95,10 @@ export const PAGINAS: Record<string, Metadados> = {
     titulo: 'Porcentagem: como calcular de cabeça com a tabuada | Tabuada Divertida',
     descricao: 'Aprenda a calcular porcentagem de cabeça usando a tabuada: atalhos, descontos, aumentos, pegadinhas e desafios com respostas.',
   },
+  '/artigos/regra-de-tres': {
+    titulo: 'Regra de três: passo a passo, direta e inversa | Tabuada Divertida',
+    descricao: 'Aprenda regra de três passo a passo usando a tabuada: direta, inversa e composta, com exemplos do dia a dia e desafios com respostas.',
+  },
   '/artigos/tabuada-metodos-antigos-x-modernos': {
     titulo: 'Tabuada: métodos antigos x métodos modernos | Tabuada Divertida',
     descricao: 'Compare as formas tradicionais de ensinar a tabuada com as abordagens modernas, veja prós e contras de cada uma e como combiná-las no aprendizado.',
