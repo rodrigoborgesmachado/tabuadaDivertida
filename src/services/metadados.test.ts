@@ -1,4 +1,5 @@
 import sitemap from '../../public/sitemap.xml?raw';
+import rotas from '../routes.tsx?raw';
 import hospedagem from '../../staticwebapp.config.json';
 import { aplicarMetadados, metadadosDaRota, PAGINAS, ROTAS_INDEXADAS, URL_SITE } from './metadados';
 
@@ -64,6 +65,15 @@ describe('metadados', () => {
     expect(hospedagem.routes).toContainEqual({ route: '/artigos/tabuada', redirect: '/tabuada', statusCode: 301 });
     expect(ROTAS_INDEXADAS).toContain('/tabuada');
     expect(ROTAS_INDEXADAS).not.toContain('/artigos/tabuada');
+  });
+
+  it('serves every route of the site and answers 404 for the other addresses', () => {
+    const caminhos = [...rotas.matchAll(/path='([^']+)'/g)].map(([, caminho]) => caminho.replace(/:\w+$/, '*'));
+    const atendidas = [...ROTAS_INDEXADAS, ...hospedagem.routes.map(({ route }) => route)];
+
+    expect(caminhos.filter((caminho) => !atendidas.includes(caminho))).toEqual(['/mais', '*']);
+    expect(hospedagem).not.toHaveProperty('navigationFallback');
+    expect(hospedagem.responseOverrides['404']).toEqual({ rewrite: '/fallback.html', statusCode: 404 });
   });
 
   it('lists in the sitemap only the public pages', () => {

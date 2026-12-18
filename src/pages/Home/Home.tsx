@@ -10,6 +10,7 @@ import { lerProgresso } from '../../gamificacao/progresso';
 import { diasSeguidosAtuais } from '../../gamificacao/sequenciaDias';
 import { useRecompensasNaoVistas } from '../../gamificacao/useRecompensasNaoVistas';
 import { jogos } from '../Jogos/jogosConfig';
+import { NUMEROS, rotaDaTabuada } from '../Tabuada/logic';
 import { ehNovo, filtros, jogoFavorito, jogoParaContinuar, lerFiltro, rotaDoJogo, salvarFiltro } from './logic';
 import './Home.css';
 
@@ -163,6 +164,17 @@ function Home() {
                     <p>
                         O Tabuada Divertida foi desenvolvido com foco total em segurança e privacidade. Nenhuma informação sensível é coletada, e todas as atividades são acessíveis sem login obrigatório.
                     </p>
+                </section>
+                <section className='home-article-preview'>
+                    <h2>✖️ Tabuada do 1 ao 10</h2>
+                    <p>
+                        Escolha um número para ver a tabuada completa, aprender dicas para memorizar, praticar e imprimir.
+                    </p>
+                    <nav className='home-atalhos home-atalhos--tabuadas' aria-label='Tabuada do 1 ao 10'>
+                        {NUMEROS.map((numero) => (
+                            <a key={numero} className='home-atalho' href={rotaDaTabuada(numero)}>Tabuada do {numero}</a>
+                        ))}
+                    </nav>
                 </section>
                 <section className='home-article-preview'>
                     <h2>📜 A História da Tabuada</h2>

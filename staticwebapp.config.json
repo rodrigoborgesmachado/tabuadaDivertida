@@ -1,24 +1,6 @@
 {
-  "navigationFallback": {
-    "rewrite": "/fallback.html",
-    "exclude": [
-      "/assets/*",
-      "/img/*",
-      "/static/*",
-      "/*.css",
-      "/*.js",
-      "/*.map",
-      "/*.png",
-      "/*.jpg",
-      "/*.jpeg",
-      "/*.svg",
-      "/favicon.ico",
-      "/robots.txt",
-      "/sitemap.xml"
-    ]
-  },
   "responseOverrides": {
-    "404": { "rewrite": "/fallback.html" }
+    "404": { "rewrite": "/fallback.html", "statusCode": 404 }
   },
   "globalHeaders": {
     "X-Frame-Options": "SAMEORIGIN",
@@ -26,6 +8,15 @@
   },
   "routes": [
     { "route": "/index.html", "redirect": "/", "statusCode": 301 },
-    { "route": "/artigos/tabuada", "redirect": "/tabuada", "statusCode": 301 }
+    { "route": "/artigos/tabuada", "redirect": "/tabuada", "statusCode": 301 },
+    { "route": "/contagem/*", "rewrite": "/fallback.html" },
+    { "route": "/jogo/*", "rewrite": "/fallback.html" },
+    { "route": "/final/*", "rewrite": "/fallback.html" },
+    { "route": "/progresso", "rewrite": "/fallback.html" },
+    { "route": "/historico", "rewrite": "/fallback.html" },
+    { "route": "/personalizar", "rewrite": "/fallback.html" },
+    { "route": "/formulario", "rewrite": "/fallback.html" },
+    { "route": "/resultados", "rewrite": "/fallback.html" },
+    { "route": "/conquistas", "rewrite": "/fallback.html" }
   ]
 }

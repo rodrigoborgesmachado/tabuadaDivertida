@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { criarProgresso, STORAGE_KEY } from '../../gamificacao/progresso';
 import { jogos } from '../Jogos/jogosConfig';
@@ -73,6 +73,13 @@ describe('Home', () => {
     expect(screen.getByText('2048')).toBeTruthy();
     expect(screen.queryByText('Memória da tabuada')).toBeNull();
     expect(window.localStorage.getItem(STORAGE_FILTRO)).toBe('logica');
+  });
+
+  it('links to the times table of each number', () => {
+    render(<MemoryRouter><Home /></MemoryRouter>);
+    const links = within(screen.getByRole('navigation', { name: 'Tabuada do 1 ao 10' })).getAllByRole('link');
+
+    expect(links.map((link) => link.getAttribute('href'))).toEqual(Array.from({ length: 10 }, (_, i) => `/tabuada-do-${i + 1}`));
   });
 
   it('shows compact shortcuts instead of the big menu buttons', () => {
