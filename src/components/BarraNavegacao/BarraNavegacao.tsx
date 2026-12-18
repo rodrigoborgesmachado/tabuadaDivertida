@@ -19,7 +19,7 @@ const itens: ItemBarra[] = [
   { to: '/jogos', rotulo: 'Jogos', icone: faGamepad, ativo: (path) => path === '/jogos' },
   { to: '/progresso', rotulo: 'Progresso', icone: faChartLine, ativo: (path) => path.startsWith('/progresso') || path === '/historico' },
   { to: '/ranking', rotulo: 'Ranking', icone: faTrophy, ativo: (path) => path.startsWith('/ranking') },
-  { to: '/mais', rotulo: 'Mais', icone: faEllipsis, ativo: (path) => ROTAS_MAIS.includes(path) || path.startsWith('/artigos') },
+  { to: '/mais', rotulo: 'Mais', icone: faEllipsis, ativo: (path) => ROTAS_MAIS.includes(path) || path.startsWith('/artigos') || path.startsWith('/tabuada') },
 ];
 
 export const telaDeJogo = (path: string) =>

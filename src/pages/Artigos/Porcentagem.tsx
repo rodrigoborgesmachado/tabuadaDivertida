@@ -96,7 +96,7 @@ function Porcentagem() {
                     <p>
                         Percebeu? <strong>30% de 70</strong> é a conta <strong>3 x 7</strong> da tabuada. Do mesmo jeito, 40% de 60
                         é 4 x 6 = 24, e 80% de 90 é 8 x 9 = 72. Se algum desses resultados ainda demora a vir, revise
-                        a <a href='/artigos/tabuada'>tabuada de 1 a 10</a>.
+                        a <a href='/tabuada'>tabuada de 1 a 10</a>.
                     </p>
                 </section>
 

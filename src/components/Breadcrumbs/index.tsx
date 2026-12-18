@@ -37,12 +37,12 @@ function Breadcrumbs() {
     'contribua': 'Contribua',
     'mais': 'Mais',
     'artigos': 'Artigos',
+    'tabuada': 'Tabuada',
   };
 
   const artigosLabelMap: Record<string, string> = {
     'aprender-matematica-com-jogos': 'Aprender matemática com jogos',
     'historia-da-tabuada': 'História da tabuada',
-    'tabuada': 'Tabuada',
     'beneficios-jogos-educacionas': 'Benefícios dos jogos educacionais',
     'dicas-para-ensinar-matematica-em-casa': 'Dicas para ensinar matemática em casa',
     'expressoes-numericas': 'Expressões numéricas',
@@ -69,6 +69,10 @@ function Breadcrumbs() {
 
   if (isJogoPath(path) && first !== 'jogos') {
     parts.unshift({ href: '/jogos', label: 'Jogos' });
+  }
+
+  if (first.startsWith('tabuada-do-')) {
+    parts.unshift({ href: '/tabuada', label: 'Tabuada' });
   }
 
   if (first === 'progresso') {

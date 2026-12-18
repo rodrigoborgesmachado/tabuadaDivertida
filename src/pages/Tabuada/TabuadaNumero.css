@@ -1,0 +1,108 @@
+.tabuada-numero__impressao {
+  display: none;
+}
+
+.tabuada-numero__resumo {
+  max-width: 800px;
+  text-align: center;
+}
+
+.tabuada-numero__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.tabuada-numero__acoes .global-button {
+  font-family: inherit;
+}
+
+.tabuada-numero__dicas ul {
+  margin-top: 8px;
+  padding-left: 20px;
+}
+
+.tabuada-numero__dicas li {
+  margin-bottom: 8px;
+}
+
+.tabuada-numero__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+  margin-top: 16px;
+}
+
+.tabuada-numero__links a {
+  font-weight: 700;
+}
+
+@media print {
+  body:has(.tabuada-numero) {
+    background: #ffffff;
+  }
+
+  body:has(.tabuada-numero)::before,
+  body:has(.tabuada-numero)::after,
+  body:has(.tabuada-numero) > :not(#root),
+  .app:has(> .tabuada-numero) > :not(.tabuada-numero),
+  .tabuada-numero ins,
+  .tabuada-numero iframe,
+  .tabuada-numero .google-auto-placed,
+  .tabuada-numero__acoes,
+  .tabuada-numero__dicas,
+  .tabuada-numero__links {
+    display: none !important;
+  }
+
+  .app:has(> .tabuada-numero) {
+    min-height: 0;
+  }
+
+  .options-preview.tabuada-numero {
+    height: auto;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    border: none;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  .tabuada-numero * {
+    color: #000000 !important;
+  }
+
+  .tabuada-numero__impressao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .tabuada-numero__impressao img {
+    width: 96px;
+    height: 96px;
+  }
+
+  .tabuada-numero .tabuada-cards-wrapper {
+    gap: 24px;
+    margin-top: 16px;
+  }
+
+  .tabuada-numero .tabuada-card {
+    width: 260px;
+    background: #ffffff;
+    border: 1px solid #000000;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .tabuada-numero .tabuada-item {
+    font-size: 1.3rem;
+  }
+}

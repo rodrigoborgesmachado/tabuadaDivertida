@@ -83,7 +83,7 @@ function RegraDeTres() {
                         12 são 3 vezes mais, então são 3 x 20 = 60 figurinhas.
                     </p>
                     <p>
-                        Com a <a href='/artigos/tabuada'>tabuada</a> na ponta da língua, você percebe na hora qual dos dois atalhos
+                        Com a <a href='/tabuada'>tabuada</a> na ponta da língua, você percebe na hora qual dos dois atalhos
                         deixa a conta mais fácil.
                     </p>
                 </section>

@@ -101,9 +101,59 @@
     <priority>0.70</priority>
   </url>
   <url>
-    <loc>https://www.tabuadadivertida.com/artigos/tabuada</loc>
-    <lastmod>2026-04-22T00:00:00+00:00</lastmod>
-    <priority>0.70</priority>
+    <loc>https://www.tabuadadivertida.com/tabuada</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-1</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-2</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-3</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-4</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-5</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-6</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-7</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-8</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-9</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.tabuadadivertida.com/tabuada-do-10</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <priority>0.80</priority>
   </url>
   <url>
     <loc>https://www.tabuadadivertida.com/artigos/beneficios-jogos-educacionas</loc>

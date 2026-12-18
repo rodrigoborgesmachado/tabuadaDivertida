@@ -40,7 +40,7 @@ function labelTipo(t: string) {
   if (t === 'S') return 'Subtração';
   if (t === 'A') return 'Adição';
   if (t === 'E') return 'Expressões Numéricas';
-  if (t === 'T') return 'Treino dos erros';
+  if (t === 'T') return 'Treino';
   if (t === 'MM') return 'Maior ou menor';
   if (t === 'QI') return 'Teste de QI com Números';
   if (t === 'CR') return 'Corrida contra o robô';

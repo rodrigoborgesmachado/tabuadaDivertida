@@ -1,4 +1,5 @@
 import sitemap from '../../public/sitemap.xml?raw';
+import hospedagem from '../../staticwebapp.config.json';
 import { aplicarMetadados, metadadosDaRota, PAGINAS, ROTAS_INDEXADAS, URL_SITE } from './metadados';
 
 const conteudo = (seletor: string, atributo: string) => document.head.querySelector(seletor)?.getAttribute(atributo);
@@ -50,6 +51,19 @@ describe('metadados', () => {
     expect(document.head.querySelector('meta[name="robots"]')).toBeNull();
     expect(conteudo('link[rel="canonical"]', 'href')).toBe(`${URL_SITE}/`);
     expect(document.head.querySelectorAll('meta[name="description"]')).toHaveLength(1);
+  });
+
+  it('gives the page of a number its own title and canonical', () => {
+    aplicarMetadados(document, '/tabuada-do-7');
+
+    expect(document.title).toBe('Tabuada do 7: multiplicação e divisão | Tabuada Divertida');
+    expect(conteudo('link[rel="canonical"]', 'href')).toBe(`${URL_SITE}/tabuada-do-7`);
+  });
+
+  it('redirects the old times table article to the main page', () => {
+    expect(hospedagem.routes).toContainEqual({ route: '/artigos/tabuada', redirect: '/tabuada', statusCode: 301 });
+    expect(ROTAS_INDEXADAS).toContain('/tabuada');
+    expect(ROTAS_INDEXADAS).not.toContain('/artigos/tabuada');
   });
 
   it('lists in the sitemap only the public pages', () => {

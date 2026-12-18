@@ -41,7 +41,8 @@ describe('BarraNavegacao', () => {
     ['/historico', 'Progresso'],
     ['/ranking', 'Ranking'],
     ['/artigos', 'Mais'],
-    ['/artigos/tabuada', 'Mais'],
+    ['/tabuada', 'Mais'],
+    ['/tabuada-do-7', 'Mais'],
     ['/mais', 'Mais'],
     ['/privacidade', 'Mais'],
   ])('marks the tab of %s as active', (path, aba) => {

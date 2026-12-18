@@ -1,3 +1,4 @@
+import { rotaDaTabuada } from '../Tabuada/logic';
 import './Artigos.css';
 
 function TabuadaPage() {
@@ -41,7 +42,7 @@ function TabuadaPage() {
             <div className='tabuada-cards-wrapper'>
                 {baseNumbers.map((base) => (
                     <div key={base} className='tabuada-card'>
-                        <h3 className='tabuada-card-title'>Tabuada do {base}</h3>
+                        <h3 className='tabuada-card-title'><a href={rotaDaTabuada(base)}>Tabuada do {base}</a></h3>
                         <ul className='tabuada-list'>
                             {baseNumbers.map((multiplier) => (
                                 <li key={multiplier} className='tabuada-item'>

@@ -1,3 +1,5 @@
+import { NUMEROS, rotaDaTabuada } from '../pages/Tabuada/logic';
+
 export const URL_SITE = 'https://www.tabuadadivertida.com';
 
 export interface Metadados {
@@ -75,10 +77,14 @@ export const PAGINAS: Record<string, Metadados> = {
     titulo: 'A história da tabuada | Tabuada Divertida',
     descricao: 'Conheça a história da tabuada, da Antiguidade à sala de aula de hoje, e como ela se tornou base do ensino da matemática.',
   },
-  '/artigos/tabuada': {
+  '/tabuada': {
     titulo: 'Tabuada de multiplicação e divisão de 1 a 10 | Tabuada Divertida',
     descricao: 'Consulte e pratique a tabuada de multiplicação e divisão de 1 a 10 para reforçar o raciocínio e a memorização das contas básicas.',
   },
+  ...Object.fromEntries(NUMEROS.map((numero) => [rotaDaTabuada(numero), {
+    titulo: `Tabuada do ${numero}: multiplicação e divisão | Tabuada Divertida`,
+    descricao: `Tabuada do ${numero} completa, de ${numero} × 1 a ${numero} × 10, com a divisão, dicas para memorizar, treino online e versão para imprimir.`,
+  }])),
   '/artigos/beneficios-jogos-educacionas': {
     titulo: 'Os benefícios dos jogos educacionais na infância | Tabuada Divertida',
     descricao: 'Veja os benefícios dos jogos educacionais para o desenvolvimento das crianças: raciocínio, memória, concentração e motivação.',
