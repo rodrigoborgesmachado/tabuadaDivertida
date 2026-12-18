@@ -41,6 +41,11 @@ function Artigos(){
                             Porcentagem de Cabeça
                         </span>
                     </a>
+                    <a href={`/artigos/regra-de-tres`} className='global-button global-button--full-width'>
+                        <span className='option-link'>
+                            Regra de Três
+                        </span>
+                    </a>
                     <a href={`/artigos/tabuada-metodos-antigos-x-modernos`} className='global-button global-button--full-width'>
                         <span className='option-link'>
                             Tabuada: Métodos Antigos x Modernos

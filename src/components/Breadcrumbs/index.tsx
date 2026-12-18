@@ -47,6 +47,7 @@ function Breadcrumbs() {
     'dicas-para-ensinar-matematica-em-casa': 'Dicas para ensinar matemática em casa',
     'expressoes-numericas': 'Expressões numéricas',
     'porcentagem': 'Porcentagem',
+    'regra-de-tres': 'Regra de três',
     'tabuada-metodos-antigos-x-modernos': 'Tabuada: métodos antigos x modernos',
   };
 
