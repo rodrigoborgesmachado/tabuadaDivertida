@@ -25,6 +25,7 @@
     "X-Content-Type-Options": "nosniff"
   },
   "routes": [
-    { "route": "/index.html", "redirect": "/", "statusCode": 301 }
+    { "route": "/index.html", "redirect": "/", "statusCode": 301 },
+    { "route": "/artigos/tabuada", "redirect": "/tabuada", "statusCode": 301 }
   ]
 }

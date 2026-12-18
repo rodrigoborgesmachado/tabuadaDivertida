@@ -32,7 +32,7 @@ function Historico(){
             retorno = 'Expressões Numéricas';
         }
         else if (tipo === 'T'){
-            retorno = 'Treino dos erros';
+            retorno = 'Treino';
         }
         else if (tipo === 'MM'){
             retorno = 'Maior ou menor';

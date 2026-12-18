@@ -69,8 +69,8 @@ function Header(){
     const isRankingActive = location.pathname.startsWith('/ranking');
     const isProgressoActive = location.pathname.startsWith('/progresso') || location.pathname === '/historico';
     const isPersonalizarActive = location.pathname.startsWith('/personalizar');
-    const isTabuadaActive = location.pathname === '/artigos/tabuada';
-    const isArtigosActive = location.pathname.startsWith('/artigos') && !isTabuadaActive;
+    const isTabuadaActive = location.pathname.startsWith('/tabuada');
+    const isArtigosActive = location.pathname.startsWith('/artigos');
 
     return(
         <header className={`site-header${app ? ' site-header--app' : ''}`}>
@@ -118,7 +118,7 @@ function Header(){
                         <NavLink to='/progresso' onClick={closeMenu} className={`nav-item ${isProgressoActive ? 'active' : ''}`}>
                             Meu progresso
                         </NavLink>
-                        <NavLink to='/artigos/tabuada' onClick={closeMenu} className={`nav-item ${isTabuadaActive ? 'active' : ''}`}>
+                        <NavLink to='/tabuada' onClick={closeMenu} className={`nav-item ${isTabuadaActive ? 'active' : ''}`}>
                             Tabuada
                         </NavLink>
                         <NavLink to='/artigos' onClick={closeMenu} className={`nav-item ${isArtigosActive ? 'active' : ''}`}>

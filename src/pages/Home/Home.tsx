@@ -175,7 +175,7 @@ function Home() {
                                 Leia a história completa
                             </span>
                         </a>
-                        <a className='global-button' href='/artigos/tabuada'>
+                        <a className='global-button' href='/tabuada'>
                             <span className='option-link'>
                                 Acesse a tabuada
                             </span>

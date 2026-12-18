@@ -16,6 +16,8 @@ import Header from './components/Header/index';
 import Breadcrumbs from './components/Breadcrumbs';
 import AprenderMatematicaJogos from './pages/Artigos/AprenderMatematicaJogos';
 import TabuadaPage from './pages/Artigos/TabuadaPage';
+import TabuadaNumero from './pages/Tabuada/TabuadaNumero';
+import { NUMEROS, rotaDaTabuada } from './pages/Tabuada/logic';
 import HistoriaTabuada from './pages/Artigos/HistoriaTabuada';
 import Artigos from './pages/Artigos/Artigos';
 import BeneficiosJogosEducacionais from './pages/Artigos/BeneficiosJogosEducacionais';
@@ -83,7 +85,9 @@ function RoutesApp() {
                 <Route path='/artigos' element={<Artigos/>}/>
                 <Route path='/artigos/aprender-matematica-com-jogos' element={<AprenderMatematicaJogos/>}/>
                 <Route path='/artigos/historia-da-tabuada' element={<HistoriaTabuada/>}/>
-                <Route path='/artigos/tabuada' element={<TabuadaPage/>}/>
+                <Route path='/artigos/tabuada' element={<Navigate to='/tabuada' replace/>}/>
+                <Route path='/tabuada' element={<TabuadaPage/>}/>
+                {NUMEROS.map((numero) => <Route key={numero} path={rotaDaTabuada(numero)} element={<TabuadaNumero numero={numero}/>}/>)}
                 <Route path='/artigos/beneficios-jogos-educacionas' element={<BeneficiosJogosEducacionais/>}/>
                 <Route path='/artigos/dicas-para-ensinar-matematica-em-casa' element={<DicasParaEnsinarMatematicaEmCasa/>}/>
                 <Route path='/artigos/expressoes-numericas' element={<ExpressoesNumericas/>}/>

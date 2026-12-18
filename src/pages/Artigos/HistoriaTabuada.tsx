@@ -161,7 +161,7 @@ function HistoriaTabuada() {
                     Pronto para explorar padrões na prática? Acesse a nossa tabuada interativa e acompanhe sua evolução com desafios
                     personalizados.
                 </p>
-                <a className='global-button' href='/artigos/tabuada'>
+                <a className='global-button' href='/tabuada'>
                     <span className='option-link'>
                         Acesse a tabuada completa
                     </span>

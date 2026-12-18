@@ -79,6 +79,13 @@ describe('Breadcrumbs', () => {
     expect(screen.getByText('Resultados').getAttribute('aria-current')).toBe('page');
   });
 
+  it('shows the main times table page before the page of a number', () => {
+    renderBreadcrumbs('/tabuada-do-7');
+
+    expect(screen.getByText('Tabuada').getAttribute('href')).toBe('/tabuada');
+    expect(screen.getByText('Tabuada do 7').getAttribute('aria-current')).toBe('page');
+  });
+
   it('shows the old x modern methods article', () => {
     renderBreadcrumbs('/artigos/tabuada-metodos-antigos-x-modernos');
 

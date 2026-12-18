@@ -16,7 +16,7 @@ function Artigos(){
                             História da Tabuada
                         </span>
                     </a>
-                    <a href={`/artigos/tabuada`} className='global-button global-button--full-width'>
+                    <a href={`/tabuada`} className='global-button global-button--full-width'>
                         <span className='option-link'>
                             Tabuada de Multiplicação e Divisão
                         </span>

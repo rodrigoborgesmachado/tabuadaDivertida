@@ -7,7 +7,7 @@ const grupos = [
   {
     titulo: 'Aprender',
     links: [
-      { to: '/artigos/tabuada', rotulo: 'Tabuada', icone: '✖️' },
+      { to: '/tabuada', rotulo: 'Tabuada', icone: '✖️' },
       { to: '/artigos', rotulo: 'Artigos', icone: '📚' },
     ],
   },
