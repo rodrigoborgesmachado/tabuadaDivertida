@@ -4,6 +4,23 @@
   padding: var(--double-default-spacing) var(--triple-default-spacing);
 }
 
+.home-boas-vindas__apresentacao {
+  width: 100%;
+  text-align: center;
+}
+
+.home-boas-vindas__apresentacao h1 {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.home-boas-vindas__apresentacao p {
+  margin: 4px 0 0;
+  color: var(--text-color-secondary);
+}
+
 .home-boas-vindas__topo {
   display: flex;
   align-items: center;

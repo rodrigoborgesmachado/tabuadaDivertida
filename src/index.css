@@ -1599,7 +1599,7 @@ hr{
   text-align: left;
 }
 
-.home-description h1,
+.home-description h2,
 .home-article-preview h2 {
   margin-bottom: var(--double-default-spacing);
   text-align: left;

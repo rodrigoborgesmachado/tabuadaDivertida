@@ -54,6 +54,13 @@ describe('metadados', () => {
     expect(document.head.querySelectorAll('meta[name="description"]')).toHaveLength(1);
   });
 
+  it('highlights the online times table and the site name on the home page', () => {
+    aplicarMetadados(document, '/');
+
+    expect(document.title).toBe('Tabuada online: jogos de tabuada grátis | Tabuada Divertida');
+    expect(conteudo('meta[name="description"]', 'content')).toMatch(/tabuada online.*jogo da tabuada/);
+  });
+
   it('gives the page of a number its own title and canonical', () => {
     aplicarMetadados(document, '/tabuada-do-7');
 

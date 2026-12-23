@@ -40,7 +40,14 @@ describe('Home', () => {
     expect(screen.queryByText(/Continuar:/)).toBeNull();
     expect(screen.queryByText('⭐ Seu favorito')).toBeNull();
     jogos.forEach((jogo) => expect(screen.getByText(jogo.nome)).toBeTruthy());
+  });
+
+  it('presents the online times table in the single main heading, at the top', () => {
+    render(<MemoryRouter><Home /></MemoryRouter>);
+
     expect(screen.getAllByRole('heading', { level: 1 })).toHaveLength(1);
+    expect(screen.getAllByRole('heading')[0].tagName).toBe('H1');
+    expect(screen.getAllByRole('heading')[0].textContent).toBe('Tabuada online');
   });
 
   it('continues the last game and marks the favorite one', () => {
