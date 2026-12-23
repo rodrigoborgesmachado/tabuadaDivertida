@@ -43,6 +43,10 @@ function Home() {
             <WalkingRobot />
             <div className='home-wrapper'>
                 <section className='options-preview home-boas-vindas'>
+                    <div className='home-boas-vindas__apresentacao'>
+                        <h1>Tabuada online</h1>
+                        <p>Jogos de tabuada grátis para aprender brincando.</p>
+                    </div>
                     <div className='home-boas-vindas__topo'>
                         <HappyRobot />
                         <div className='home-boas-vindas__texto'>
@@ -140,9 +144,9 @@ function Home() {
                     </div>
                 </section>
                 <section className='home-description'>
-                    <h1>🎯 Matemática divertida para todas as idades</h1>
+                    <h2>🎯 Matemática divertida para todas as idades</h2>
                     <p>
-                        Tabuada Divertida é uma plataforma educacional com jogos de matemática para estudantes de todas as idades praticarem de maneira leve e envolvente.
+                        Tabuada Divertida é uma plataforma educacional com tabuada online, jogos de tabuada e outros jogos de matemática para estudantes de todas as idades praticarem de maneira leve e envolvente.
                         Tem tabuada de multiplicação, divisão, adição e subtração contra o relógio, corrida contra o robô, memória da tabuada, 2048, comparação de frações e decimais no Maior ou menor e desafios de lógica e padrões no Teste de QI com Números.
                     </p>
                     <p>

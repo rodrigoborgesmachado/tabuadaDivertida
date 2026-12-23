@@ -9,13 +9,13 @@ export interface Metadados {
 
 export const METADADOS_PADRAO: Metadados = {
   titulo: 'Tabuada Divertida',
-  descricao: 'Site para prática de tabuda de multiplicação, adição, subtração e divisão. Um jogo online, para resolver o máximo de questões em menos tempo possível.',
+  descricao: 'Site para prática de tabuada de multiplicação, adição, subtração e divisão. Um jogo online, para resolver o máximo de questões em menos tempo possível.',
 };
 
 export const PAGINAS: Record<string, Metadados> = {
   '/': {
-    titulo: 'Tabuada Divertida: jogos de matemática para crianças',
-    descricao: 'Jogos de matemática online e gratuitos para todas as idades: tabuada, contagem, lógica, sudoku, horas e muito mais, com medalhas, níveis e ranking.',
+    titulo: 'Tabuada online: jogos de tabuada grátis | Tabuada Divertida',
+    descricao: 'Treine a tabuada online com jogos grátis, direto no navegador: jogo da tabuada contra o relógio, memória, corrida contra o robô e muito mais.',
   },
   '/selecionarjogo': {
     titulo: 'Jogo da tabuada: multiplicação, divisão, adição e subtração | Tabuada Divertida',
